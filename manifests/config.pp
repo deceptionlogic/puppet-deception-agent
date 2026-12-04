@@ -6,6 +6,8 @@ class deceptionagent::config {
 
 file { '/etc/deceptionlogic/agent.conf':
   content => template('deceptionagent/agent.conf.erb'),
-  mode    => '0644',
+  owner   => 'root',
+  group   => 'root',
+  mode    => '0600',
 }
 }
